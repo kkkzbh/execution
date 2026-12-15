@@ -1,0 +1,7 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$structbeman_1_1execution26_1_1parallel__scheduler__replacement_1_1receiver__proxy.html" title=" " alt="" coords="5,5,221,67"/>
+<area shape="rect" id="Node000001" href="$structbeman_1_1execution_1_1parallel__scheduler__replacement_1_1bulk__item__receiver__proxy.html" title=" " alt="" coords="269,48,463,110"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="236,54,271,62,266,63,236,60"/>
+<area shape="rect" id="Node000002" href="$structbeman_1_1execution_1_1parallel__scheduler__replacement_1_1receiver__proxy.html" title=" " alt="" coords="16,91,210,152"/>
+<area shape="poly" id="edge2_Node000002_Node000001" title=" " alt="" coords="225,100,271,95,266,96,226,105"/>
+</map>
